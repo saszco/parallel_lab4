@@ -1,0 +1,17 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,org/example/benchmarks/CommonWordsBenchmark.forkJoin
+inline,org/example/benchmarks/CommonWordsBenchmark.sequential
+inline,org/example/benchmarks/CommonWordsBenchmark.setup
+inline,org/example/benchmarks/DocumentSearchBenchmark.forkJoin
+inline,org/example/benchmarks/DocumentSearchBenchmark.sequential
+inline,org/example/benchmarks/DocumentSearchBenchmark.setup
+inline,org/example/benchmarks/MatrixMultiplicationBenchmark.forkJoinStriped
+inline,org/example/benchmarks/MatrixMultiplicationBenchmark.sequential
+inline,org/example/benchmarks/MatrixMultiplicationBenchmark.setup
+inline,org/example/benchmarks/TextAnalysisBenchmark.forkJoin
+inline,org/example/benchmarks/TextAnalysisBenchmark.sequential
+inline,org/example/benchmarks/TextAnalysisBenchmark.setup
